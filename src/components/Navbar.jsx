@@ -64,7 +64,7 @@ export default function Navbar() {
       </div>
 
       {/* === MAIN NAVBAR === */}
-      <nav className="fixed top-12 left-0 right-0 z-40 bg-white/95 backdrop-blur-2xl shadow-2xl border-b border-gray-100 transition-all duration-500">
+      <nav className="fixed top-10 left-0 right-0 z-20 bg-white/95 backdrop-blur-2xl shadow-2xl border-b border-gray-100 transition-all duration-500">
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
           {/* Logo */}
           <Link 
@@ -178,9 +178,6 @@ export default function Navbar() {
           </>
         )}
       </AnimatePresence>
-
-      {/* Spacer for fixed navbar */}
-      <div className="h-36 lg:h-44" />
     </>
   );
 }

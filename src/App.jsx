@@ -20,15 +20,6 @@ function App() {
      <Navbar />
 
       <ScrollToTop />
-
-      <main>
-        <Suspense
-          fallback={
-            <div>
-             
-            </div>
-          }
-        >
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutPage />} />
@@ -37,8 +28,6 @@ function App() {
             <Route path="/clients" element={<ClientPage />} />
             <Route path="/contact" element={<ContactPage />} />
           </Routes>
-        </Suspense>
-      </main>
 
       {/* Fixed Footer */}
       <Footer />
